@@ -43,10 +43,11 @@ Building SaaS platforms, AI-powered applications and digital products. Intereste
 
 ---
 
+
 ### contribution graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=bekw-eg&bg_color=0d1117&color=c9d1d9&line=ffffff&point=ffffff&area=true&area_color=ffffff&hide_border=true&hide_title=true" width="100%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=bekw-eg&theme=github_dark" width="100%" alt="Contribution graph" />
 </p>
 
 ---
@@ -54,9 +55,10 @@ Building SaaS platforms, AI-powered applications and digital products. Intereste
 ### statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=bekw-eg&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=c9d1d9&icon_color=ffffff&rank_icon=github" width="49%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bekw-eg&layout=compact&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=c9d1d9" width="39%" />
+  <img src="https://github-stats-extended.vercel.app/api?username=bekw-eg&show_icons=true&theme=github_dark&hide_border=true" width="49%" alt="GitHub statistics" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=bekw-eg&layout=compact&theme=github_dark&hide_border=true" width="39%" alt="Top languages" />
 </p>
+
 
 ---
 
