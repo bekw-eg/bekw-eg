@@ -1,8 +1,4 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=00FF9C&center=true&vCenter=true&width=600&lines=Hi,+I'm+berdibeeeq;Full-stack+developer+from+Astana;Building+SaaS+%2B+AI+products;Always+building+something." />
-</p>
-
-<p align="center">
   <img src="./banner.png" width="100%" alt="berdibeeeq" />
 </p>
 
@@ -21,15 +17,15 @@ Building SaaS platforms, AI-powered applications and digital products. Intereste
 - constantly learning and experimenting
 
 <details>
-<summary><b>🔭 now</b></summary>
+<summary><b>now</b></summary>
 
-- 🏗️ building a multi-tenant SaaS
-- 🤖 experimenting with AI-powered apps
-- 📚 studying software architecture at Astana IT College
+- building a multi-tenant SaaS
+- experimenting with AI-powered apps
+- studying software architecture at Astana IT College
 
 </details>
 
-[portfolio](https://berdibeeq.space) · [github](https://github.com/bekw-eg)
+[portfolio](https://berdibeeeq.space/) · [github](https://github.com/bekw-eg)
 
 ---
 
@@ -87,7 +83,7 @@ Building SaaS platforms, AI-powered applications and digital products. Intereste
 ---
 
 <p align="center">
-  <a href="https://berdibeeq.space"><img src="https://img.shields.io/badge/portfolio-000?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://berdibeeeq.space/"><img src="https://img.shields.io/badge/portfolio-000?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
   <a href="https://github.com/bekw-eg"><img src="https://img.shields.io/badge/github-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
