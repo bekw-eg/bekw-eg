@@ -1,6 +1,13 @@
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=00FF9C&center=true&vCenter=true&width=600&lines=Hi,+I'm+berdibeeeq;Full-stack+developer+from+Astana;Building+SaaS+%2B+AI+products;Always+building+something." />
+</p>
 
 <p align="center">
   <img src="./banner.png" width="100%" alt="berdibeeeq" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=bekw-eg&style=for-the-badge&color=blueviolet&label=PROFILE+VIEWS" />
 </p>
 
 ### about
@@ -13,14 +20,30 @@ Building SaaS platforms, AI-powered applications and digital products. Intereste
 - building solutions for real-world problems
 - constantly learning and experimenting
 
+<details>
+<summary><b>🔭 now</b></summary>
+
+- 🏗️ building a multi-tenant SaaS
+- 🤖 experimenting with AI-powered apps
+- 📚 studying software architecture at Astana IT College
+
+</details>
+
 [portfolio](https://berdibeeq.space) · [github](https://github.com/bekw-eg)
 
 ---
 
 ### core skills
 
-<p>
-  <img src="https://skillicons.dev/icons?i=ts,js,react,python,cs,git,github,vscode&theme=dark" />
+<p align="center">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
 </p>
 
 - **languages:** TypeScript, JavaScript, Python, C#
@@ -43,7 +66,6 @@ Building SaaS platforms, AI-powered applications and digital products. Intereste
 
 ---
 
-
 ### contribution graph
 
 <p align="center">
@@ -58,8 +80,16 @@ Building SaaS platforms, AI-powered applications and digital products. Intereste
   <img src="https://github-stats-extended.vercel.app/api?username=bekw-eg&show_icons=true&hide_border=true&hide_rank=true&hide=stars,issues&bg_color=00000000&title_color=ffffff&text_color=c9d1d9&icon_color=ffffff" />
 </p>
 
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=bekw-eg&theme=onedark&no-frame=true&row=1&column=7" />
+</p>
 
 ---
+
+<p align="center">
+  <a href="https://berdibeeq.space"><img src="https://img.shields.io/badge/portfolio-000?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://github.com/bekw-eg"><img src="https://img.shields.io/badge/github-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+</p>
 
 <p align="center">
   <i>✦ always building something.</i>
