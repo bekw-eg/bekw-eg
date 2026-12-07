@@ -77,7 +77,12 @@ Building SaaS platforms, AI-powered applications and digital products. Intereste
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=bekw-eg&theme=onedark&no-frame=true&row=1&column=7" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=bekw-eg&theme=dark&hide_border=true&background=00000000" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=bekw-eg&theme=github_dark" width="49%" alt="Repos per language" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=bekw-eg&theme=github_dark" width="49%" alt="Most commit language" />
 </p>
 
 ---
