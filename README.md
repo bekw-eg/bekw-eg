@@ -49,19 +49,6 @@ Building SaaS platforms, AI-powered applications and digital products. Intereste
 
 ---
 
-### selected projects
-
-| project | description |
-| :--- | :--- |
-| [Meder](https://github.com/bekw-eg/Meder) | QR-based emergency assistance platform |
-| [PracticeFlow](https://github.com/bekw-eg/PracticeFlow) | Multi-tenant internship management system |
-| [oqu](https://github.com/bekw-eg/oqu) | Reading and mathematical literacy platform |
-| [Synaq](https://github.com/bekw-eg/Synaq) | Mathematics testing platform |
-| [AWAKEN](https://github.com/bekw-eg/AWAKEN) | Web-based fitness RPG |
-| [anti-stall](https://github.com/bekw-eg/anti-stall) | Interactive axolotl clicker game |
-
----
-
 ### contribution graph
 
 <p align="center">
