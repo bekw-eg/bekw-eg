@@ -55,8 +55,7 @@ Building SaaS platforms, AI-powered applications and digital products. Intereste
 ### statistics
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=bekw-eg&show_icons=true&theme=github_dark&hide_border=true" width="49%" alt="GitHub statistics" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=bekw-eg&layout=compact&theme=github_dark&hide_border=true" width="39%" alt="Top languages" />
+  <img src="https://github-stats-extended.vercel.app/api?username=bekw-eg&show_icons=true&hide_border=true&hide_rank=true&hide=stars,issues&bg_color=00000000&title_color=ffffff&text_color=c9d1d9&icon_color=ffffff" />
 </p>
 
 
