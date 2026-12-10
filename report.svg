@@ -59,13 +59,14 @@
 <text x="305.0" y="895" font-family="Georgia, 'Times New Roman', Times, serif" font-size="19" text-anchor="middle" fill="#1a1a1a">8</text>
 <rect x="366" y="869" width="106" height="40" fill="#e9e7df" stroke="#1a1a1a" stroke-width="1"/>
 <text x="419.0" y="895" font-family="Georgia, 'Times New Roman', Times, serif" font-size="19" text-anchor="middle" fill="#1a1a1a">9</text>
-<rect x="480" y="869" width="106" height="40" fill="none" stroke="#9a9a94" stroke-width="1" stroke-dasharray="4 3"/>
+<rect x="480" y="869" width="106" height="40" fill="#e9e7df" stroke="#1a1a1a" stroke-width="1"/>
+<text x="533.0" y="895" font-family="Georgia, 'Times New Roman', Times, serif" font-size="19" text-anchor="middle" fill="#1a1a1a">10</text>
 <rect x="594" y="869" width="106" height="40" fill="none" stroke="#9a9a94" stroke-width="1" stroke-dasharray="4 3"/>
 <rect x="708" y="869" width="106" height="40" fill="none" stroke="#9a9a94" stroke-width="1" stroke-dasharray="4 3"/>
 <rect x="0" y="927" width="840" height="164" fill="#1a1a1a"/>
 <text x="24" y="961" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" letter-spacing="1.2" text-anchor="start" fill="#d9d8d0">03 / STREAK RECORD</text>
 <path fill="#f5f4ef" d="M810,950 C810.84,954.55 812.45,956.16 817,957 C812.45,957.84 810.84,959.45 810,964 C809.16,959.45 807.55,957.84 803,957 C807.55,956.16 809.16,954.55 810,950Z"/>
-<text x="22" y="1047" font-family="Georgia, 'Times New Roman', Times, serif" font-size="100" letter-spacing="-3" fill="#f5f4ef">14<tspan font-size="46" font-style="italic" letter-spacing="0" dx="16">days</tspan></text>
+<text x="22" y="1047" font-family="Georgia, 'Times New Roman', Times, serif" font-size="100" letter-spacing="-3" fill="#f5f4ef">00<tspan font-size="46" font-style="italic" letter-spacing="0" dx="16">days</tspan></text>
 <text x="24" y="1075" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10" letter-spacing="1.2" text-anchor="start" fill="#a9a8a0">CURRENT STREAK</text>
 <text x="442" y="1047" font-family="Georgia, 'Times New Roman', Times, serif" font-size="100" letter-spacing="-3" fill="#f5f4ef">14<tspan font-size="46" font-style="italic" letter-spacing="0" dx="16">days</tspan></text>
 <text x="444" y="1075" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10" letter-spacing="1.2" text-anchor="start" fill="#a9a8a0">LONGEST STREAK</text>
