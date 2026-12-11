@@ -15,7 +15,7 @@
 <text x="24" y="478" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" letter-spacing="1.2" text-anchor="start" fill="#55554f">— CONSTANTLY LEARNING AND EXPERIMENTING</text>
 <line x1="24" y1="511" x2="816" y2="511" stroke="#1a1a1a" stroke-width="1.5"/>
 <line x1="420" y1="529" x2="420" y2="707" stroke="#1a1a1a" stroke-width="1"/>
-<text x="18" y="637" font-family="Georgia, 'Times New Roman', Times, serif" font-size="164" letter-spacing="-8" fill="#1a1a1a">1355</text>
+<text x="18" y="637" font-family="Georgia, 'Times New Roman', Times, serif" font-size="164" letter-spacing="-8" fill="#1a1a1a">1278</text>
 <text x="24" y="705" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" letter-spacing="1.2" text-anchor="start" fill="#1a1a1a">01 / CONTRIBUTIONS IN 2026</text>
 <text x="440" y="637" font-family="Georgia, 'Times New Roman', Times, serif" font-size="164" letter-spacing="-8" fill="#1a1a1a">20</text>
 <text x="440" y="705" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" letter-spacing="1.2" text-anchor="start" fill="#1a1a1a">02 / REPOSITORIES — 0 STARS · 0 FOLLOWERS</text>
@@ -29,16 +29,16 @@
 <text x="191.0" y="799" font-family="Georgia, 'Times New Roman', Times, serif" font-size="19" text-anchor="middle" fill="#1a1a1a">23</text>
 <rect x="252" y="773" width="106" height="40" fill="#e9e7df" stroke="#1a1a1a" stroke-width="1"/>
 <text x="305.0" y="799" font-family="Georgia, 'Times New Roman', Times, serif" font-size="19" text-anchor="middle" fill="#1a1a1a">24</text>
-<rect x="366" y="773" width="106" height="40" fill="url(#hatch)" stroke="#1a1a1a" stroke-width="1"/>
-<text x="419.0" y="799" font-family="Georgia, 'Times New Roman', Times, serif" font-size="19" text-anchor="middle" fill="#1a1a1a">25</text>
+<rect x="366" y="773" width="106" height="40" fill="#7c7c78" stroke="#1a1a1a" stroke-width="1"/>
+<text x="419.0" y="799" font-family="Georgia, 'Times New Roman', Times, serif" font-size="19" text-anchor="middle" fill="#ffffff">25</text>
 <rect x="480" y="773" width="106" height="40" fill="url(#hatch)" stroke="#1a1a1a" stroke-width="1"/>
 <text x="533.0" y="799" font-family="Georgia, 'Times New Roman', Times, serif" font-size="19" text-anchor="middle" fill="#1a1a1a">26</text>
 <rect x="594" y="773" width="106" height="40" fill="#1a1a1a" stroke="#1a1a1a" stroke-width="1"/>
 <text x="647.0" y="799" font-family="Georgia, 'Times New Roman', Times, serif" font-size="19" text-anchor="middle" fill="#ffffff">27</text>
-<rect x="708" y="773" width="106" height="40" fill="url(#hatch)" stroke="#1a1a1a" stroke-width="1"/>
-<text x="761.0" y="799" font-family="Georgia, 'Times New Roman', Times, serif" font-size="19" text-anchor="middle" fill="#1a1a1a">28</text>
-<rect x="24" y="821" width="106" height="40" fill="url(#hatch)" stroke="#1a1a1a" stroke-width="1"/>
-<text x="77.0" y="847" font-family="Georgia, 'Times New Roman', Times, serif" font-size="19" text-anchor="middle" fill="#1a1a1a">29</text>
+<rect x="708" y="773" width="106" height="40" fill="#7c7c78" stroke="#1a1a1a" stroke-width="1"/>
+<text x="761.0" y="799" font-family="Georgia, 'Times New Roman', Times, serif" font-size="19" text-anchor="middle" fill="#ffffff">28</text>
+<rect x="24" y="821" width="106" height="40" fill="#7c7c78" stroke="#1a1a1a" stroke-width="1"/>
+<text x="77.0" y="847" font-family="Georgia, 'Times New Roman', Times, serif" font-size="19" text-anchor="middle" fill="#ffffff">29</text>
 <rect x="138" y="821" width="106" height="40" fill="url(#hatch)" stroke="#1a1a1a" stroke-width="1"/>
 <text x="191.0" y="847" font-family="Georgia, 'Times New Roman', Times, serif" font-size="19" text-anchor="middle" fill="#1a1a1a">30</text>
 <rect x="252" y="821" width="106" height="40" fill="url(#hatch)" stroke="#1a1a1a" stroke-width="1"/>
@@ -61,12 +61,13 @@
 <text x="419.0" y="895" font-family="Georgia, 'Times New Roman', Times, serif" font-size="19" text-anchor="middle" fill="#1a1a1a">9</text>
 <rect x="480" y="869" width="106" height="40" fill="url(#hatch)" stroke="#1a1a1a" stroke-width="1"/>
 <text x="533.0" y="895" font-family="Georgia, 'Times New Roman', Times, serif" font-size="19" text-anchor="middle" fill="#1a1a1a">10</text>
-<rect x="594" y="869" width="106" height="40" fill="none" stroke="#9a9a94" stroke-width="1" stroke-dasharray="4 3"/>
+<rect x="594" y="869" width="106" height="40" fill="url(#hatch)" stroke="#1a1a1a" stroke-width="1"/>
+<text x="647.0" y="895" font-family="Georgia, 'Times New Roman', Times, serif" font-size="19" text-anchor="middle" fill="#1a1a1a">11</text>
 <rect x="708" y="869" width="106" height="40" fill="none" stroke="#9a9a94" stroke-width="1" stroke-dasharray="4 3"/>
 <rect x="0" y="927" width="840" height="164" fill="#1a1a1a"/>
 <text x="24" y="961" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" letter-spacing="1.2" text-anchor="start" fill="#d9d8d0">03 / STREAK RECORD</text>
 <path fill="#f5f4ef" d="M810,950 C810.84,954.55 812.45,956.16 817,957 C812.45,957.84 810.84,959.45 810,964 C809.16,959.45 807.55,957.84 803,957 C807.55,956.16 809.16,954.55 810,950Z"/>
-<text x="22" y="1047" font-family="Georgia, 'Times New Roman', Times, serif" font-size="100" letter-spacing="-3" fill="#f5f4ef">16<tspan font-size="46" font-style="italic" letter-spacing="0" dx="16">days</tspan></text>
+<text x="22" y="1047" font-family="Georgia, 'Times New Roman', Times, serif" font-size="100" letter-spacing="-3" fill="#f5f4ef">17<tspan font-size="46" font-style="italic" letter-spacing="0" dx="16">days</tspan></text>
 <text x="24" y="1075" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10" letter-spacing="1.2" text-anchor="start" fill="#a9a8a0">CURRENT STREAK</text>
 <text x="442" y="1047" font-family="Georgia, 'Times New Roman', Times, serif" font-size="100" letter-spacing="-3" fill="#f5f4ef">17<tspan font-size="46" font-style="italic" letter-spacing="0" dx="16">days</tspan></text>
 <text x="444" y="1075" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10" letter-spacing="1.2" text-anchor="start" fill="#a9a8a0">LONGEST STREAK</text>
@@ -75,12 +76,12 @@
 <text x="60" y="1161" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" fill="#1a1a1a">TypeScript</text>
 <rect x="230" y="1153" width="510" height="5" fill="#dcdad2"/>
 <rect x="230" y="1153" width="510.0" height="5" fill="#1a1a1a"/>
-<text x="816" y="1161" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" letter-spacing="1.2" text-anchor="end" fill="#55554f">45.4%</text>
+<text x="816" y="1161" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" letter-spacing="1.2" text-anchor="end" fill="#55554f">45.2%</text>
 <text x="24" y="1195" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" letter-spacing="1.2" text-anchor="start" fill="#8a8a84">02</text>
 <text x="60" y="1195" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" fill="#1a1a1a">Python</text>
 <rect x="230" y="1187" width="510" height="5" fill="#dcdad2"/>
-<rect x="230" y="1187" width="182.8" height="5" fill="#1a1a1a"/>
-<text x="816" y="1195" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" letter-spacing="1.2" text-anchor="end" fill="#55554f">16.3%</text>
+<rect x="230" y="1187" width="185.9" height="5" fill="#1a1a1a"/>
+<text x="816" y="1195" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" letter-spacing="1.2" text-anchor="end" fill="#55554f">16.5%</text>
 <text x="24" y="1229" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" letter-spacing="1.2" text-anchor="start" fill="#8a8a84">03</text>
 <text x="60" y="1229" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" fill="#1a1a1a">JavaScript</text>
 <rect x="230" y="1221" width="510" height="5" fill="#dcdad2"/>
@@ -90,12 +91,12 @@
 <text x="60" y="1263" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" fill="#1a1a1a">C#</text>
 <rect x="230" y="1255" width="510" height="5" fill="#dcdad2"/>
 <rect x="230" y="1255" width="104.3" height="5" fill="#1a1a1a"/>
-<text x="816" y="1263" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" letter-spacing="1.2" text-anchor="end" fill="#55554f">9.3%</text>
+<text x="816" y="1263" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" letter-spacing="1.2" text-anchor="end" fill="#55554f">9.2%</text>
 <text x="24" y="1297" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" letter-spacing="1.2" text-anchor="start" fill="#8a8a84">05</text>
 <text x="60" y="1297" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14.5" fill="#1a1a1a">HTML</text>
 <rect x="230" y="1289" width="510" height="5" fill="#dcdad2"/>
-<rect x="230" y="1289" width="70.5" height="5" fill="#1a1a1a"/>
-<text x="816" y="1297" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" letter-spacing="1.2" text-anchor="end" fill="#55554f">6.3%</text>
+<rect x="230" y="1289" width="70.4" height="5" fill="#1a1a1a"/>
+<text x="816" y="1297" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" letter-spacing="1.2" text-anchor="end" fill="#55554f">6.2%</text>
 <line x1="24" y1="1325" x2="816" y2="1325" stroke="#1a1a1a" stroke-width="1.0"/>
 <text x="24" y="1355" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" letter-spacing="1.2" text-anchor="start" fill="#1a1a1a">FIG. 03 — STACK</text>
 <line x1="24" y1="1373" x2="816" y2="1373" stroke="#b9b8b0" stroke-width="0.6"/>
